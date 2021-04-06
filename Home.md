@@ -5,6 +5,7 @@ Welcome to the EnderChest-Plugin-Command-MC wiki!
 ### [Commands](https://github.com/HappyRogelio7/EnderChest-Plugin-Command-MC/wiki/Commands)
 ### [Permissions](https://github.com/HappyRogelio7/EnderChest-Plugin-Command-MC/wiki/Permissions)
 
+![](https://raw.githubusercontent.com/HappyRogelio7/EnderChest-Plugin-Command-MC/main/Wiki/EnderChest-Plugin-Command-MC-INFO.png)
 
 ***
 
