@@ -20,6 +20,6 @@ cmd = Command.
 
 ![]()
 
-## Cmd: /ec <player>
+## Cmd: /ec ```<player>```
 
 ![]()
