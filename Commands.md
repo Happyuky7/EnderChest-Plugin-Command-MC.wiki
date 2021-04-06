@@ -14,12 +14,12 @@ cmd = Command.
 
 ## Cmd: /enderchesthelp OR /echelp
 
+![](https://raw.githubusercontent.com/HappyRogelio7/EnderChest-Plugin-Command-MC/main/Wiki/EnderChest-Plugin-Command-MC-CMD-ECHELP.png)
+
+## Cmd: /enderchest OR /ec
+
 ![]()
 
-## Cmd: /ec
-
-![]()
-
-## Cmd: /ec `<player>`
+## Cmd: /enderchest `<player>` OR /ec `<player>`
 
 ![]()
