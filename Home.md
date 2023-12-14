@@ -2,11 +2,11 @@ Welcome to the EnderChest-Plugin-Command-MC wiki!
 
 ## **Here you will find Detailed Information About the EnderChest-Plugin-Command-MC plugin**
 
-### [Commands](https://github.com/HappyRogelio7/EnderChest-Plugin-Command-MC/wiki/Commands)
-### [Permissions](https://github.com/HappyRogelio7/EnderChest-Plugin-Command-MC/wiki/Permissions)
+### [Commands](https://github.com/Happyuky7/EnderChest-Plugin-Command-MC/wiki/Commands)
+### [Permissions](https://github.com/Happyuky7/EnderChest-Plugin-Command-MC/wiki/Permissions)
 
 
-![](https://raw.githubusercontent.com/HappyRogelio7/EnderChest-Plugin-Command-MC/main/Wiki/EnderChest-Plugin-Command-MC-INFO.png)
+![](https://raw.githubusercontent.com/Happyuky7/EnderChest-Plugin-Command-MC/main/Wiki/EnderChest-Plugin-Command-MC-INFO.png)
 
 
 ***
